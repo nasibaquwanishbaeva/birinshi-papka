@@ -1,0 +1,17 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="nasiba. quwanishbaeva"/>
+        <attribute name="authors" value="8Taq"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-09 03:13:35 "/>
+        <attribute name="created" value="OFRhcTtESUdJVEFMX1VaOzIwMjYtMTItMDk7IjAyOjIzOjA3ICI7MjMyMQ=="/>
+        <attribute name="edited" value="OFRhcTtESUdJVEFMX1VaOzIwMjYtMTItMDk7IjAzOjEzOjM1ICI7NTsyNDM0"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <output expression="18 + 28" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>
