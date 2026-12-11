@@ -1,0 +1,21 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="nasikosh"/>
+        <attribute name="authors" value="8Taq"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-11 03:24:47 "/>
+        <attribute name="created" value="OFRhcTtESUdJVEFMX1VaOzIwMjYtMTItMTE7IjAyOjU5OjI1ICI7MjMyMw=="/>
+        <attribute name="edited" value="OFRhcTtESUdJVEFMX1VaOzIwMjYtMTItMTE7IjAzOjI0OjQ3ICI7MjsyNDI5"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="n, i" type="Integer" array="False" size=""/>
+            <assign variable="n" expression="12"/>
+            <for variable="i" start="1" end="10" direction="inc" step="1">
+                <output expression="i * n" newline="True"/>
+            </for>
+        </body>
+    </function>
+</flowgorithm>
